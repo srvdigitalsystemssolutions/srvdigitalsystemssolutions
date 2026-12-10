@@ -1,26 +1,27 @@
 <div align="center">
 
-# The SRV Team
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0E0E0E,100:B28228&height=160&section=header&text=THE%20TEAM&fontSize=42&fontColor=FFE002&fontAlignY=45&desc=Nine%20specialists.%20One%20accountable%20lead.&descAlignY=70&descSize=16&descColor=FFB606" width="100%"/>
 
-**Nine specialists. Three tiers. One accountable lead.**
+**Three heads. Two senior practitioners. Four technical specialists. One standard.**
 
-*You work with one person. The work is done by the person on the team best qualified for it.*
+*You work with one person. The work is done by the person best qualified for it.*
 
-[← Back to main README](README.md) · [Full service catalog →](SERVICES.md)
+<a href="README.md"><img src="https://img.shields.io/badge/←_Back_to_README-1C1C1C?style=for-the-badge" alt="Back"/></a>
+<a href="SERVICES.md"><img src="https://img.shields.io/badge/Full_Catalog_→-1C1C1C?style=for-the-badge" alt="Services"/></a>
 
 </div>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1C1C1C,50:B28228,100:1C1C1C&height=2&width=100%"/>
 
-## At a glance
+## At a Glance
 
 | Tier | Role | People |
 |:---|:---|:---|
 | **Heads** | Direction, client relationships, scope sign-off | Sriram V · Vishwa Rathinam S · Ganesh S |
 | **Senior Practitioners** | Delivery leadership in AI/ML, data, B2B marketing | Venkat Charan V · Guru Prasad B |
-| **Technical Specialists** | Hands-on engineering, IoT, interactive media, manufacturing | Siranjeevee R · Varun G · Venkatramanujam N N · Pallanivelraji P |
+| **Technical Specialists** | Hands-on engineering, IoT, interactive, manufacturing | Siranjeevee R · Varun G · Venkatramanujam N N · Pallanivelraji P |
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1C1C1C,50:B28228,100:1C1C1C&height=2&width=100%"/>
 
 ## Tier 1 — Heads
 
@@ -28,7 +29,7 @@
 <tr>
 <td align="center" width="50%" valign="top">
 
-<img src="https://raw.githubusercontent.com/srvdigitalsystemssolutions/srvdigitalsystemssolutions/main/images/Sriram-v.jpg" width="120" alt="Sriram V"/>
+<img src="https://raw.githubusercontent.com/srvdigitalsystemssolutions/srvdigitalsystemssolutions/main/images/Sriram-v.jpg" width="130" alt="Sriram V"/>
 
 ### Sriram V
 
@@ -39,16 +40,17 @@
 Founder and accountable lead. Single point of contact for every client.
 B.E. Computer Science (Cyber Security), Class of 2026 · Diploma in Mechatronics.
 2 IEEE-published research projects across 4 papers (WAF AI, CSSS).
-IBM Z Datathon 2025 — 2nd Place National, Team BIG IRON.
+IBM Z Datathon 2025 — 2nd Place National.
 IBM internship (6 months) · 55+ professional certifications.
 
 <a href="https://www.linkedin.com/in/sriram-v-38305a220/"><img src="https://img.shields.io/badge/LinkedIn-1C1C1C?style=flat-square&logo=linkedin&logoColor=FFE002"/></a>
 <a href="https://github.com/Darkwebnew"><img src="https://img.shields.io/badge/GitHub-1C1C1C?style=flat-square&logo=github&logoColor=FFE002"/></a>
+<a href="https://wa.me/918754748489"><img src="https://img.shields.io/badge/WhatsApp-1C1C1C?style=flat-square&logo=whatsapp&logoColor=FFE002"/></a>
 
 </td>
 <td align="center" width="50%" valign="top">
 
-<img src="https://raw.githubusercontent.com/srvdigitalsystemssolutions/srvdigitalsystemssolutions/main/images/Vishwa-Rathinam-S.png" width="120" alt="Vishwa Rathinam S"/>
+<img src="https://raw.githubusercontent.com/srvdigitalsystemssolutions/srvdigitalsystemssolutions/main/images/Vishwa-Rathinam-S.png" width="130" alt="Vishwa Rathinam S"/>
 
 ### Vishwa Rathinam S
 
@@ -64,13 +66,14 @@ Google Tunix Hackathon participant.
 
 <a href="https://www.linkedin.com/in/vishwa-rathinam-01a934282/"><img src="https://img.shields.io/badge/LinkedIn-1C1C1C?style=flat-square&logo=linkedin&logoColor=FFE002"/></a>
 <a href="https://github.com/VishwaRathinam14"><img src="https://img.shields.io/badge/GitHub-1C1C1C?style=flat-square&logo=github&logoColor=FFE002"/></a>
+<a href="https://wa.me/916379835743"><img src="https://img.shields.io/badge/WhatsApp-1C1C1C?style=flat-square&logo=whatsapp&logoColor=FFE002"/></a>
 
 </td>
 </tr>
 <tr>
 <td align="center" width="100%" colspan="2" valign="top">
 
-<img src="https://raw.githubusercontent.com/srvdigitalsystemssolutions/srvdigitalsystemssolutions/main/images/Ganesh-S.png" width="120" alt="Ganesh S"/>
+<img src="https://raw.githubusercontent.com/srvdigitalsystemssolutions/srvdigitalsystemssolutions/main/images/Ganesh-S.png" width="130" alt="Ganesh S"/>
 
 ### Ganesh S
 
@@ -89,7 +92,7 @@ Klaviyo Deliverability Certified.
 </tr>
 </table>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1C1C1C,50:B28228,100:1C1C1C&height=2&width=100%"/>
 
 ## Tier 2 — Senior Practitioners
 
@@ -97,7 +100,7 @@ Klaviyo Deliverability Certified.
 <tr>
 <td align="center" width="50%" valign="top">
 
-<img src="https://raw.githubusercontent.com/srvdigitalsystemssolutions/srvdigitalsystemssolutions/main/images/Venkat-Charan-V.png" width="120" alt="Venkat Charan V"/>
+<img src="https://raw.githubusercontent.com/srvdigitalsystemssolutions/srvdigitalsystemssolutions/main/images/Venkat-Charan-V.png" width="130" alt="Venkat Charan V"/>
 
 ### Venkat Charan V
 
@@ -116,11 +119,11 @@ Assistive-technology footwear for visually-impaired users.
 </td>
 <td align="center" width="50%" valign="top">
 
-<img src="https://raw.githubusercontent.com/srvdigitalsystemssolutions/srvdigitalsystemssolutions/main/images/Guru-Prasad-B.jpeg" width="120" alt="Guru Prasad B"/>
+<img src="https://raw.githubusercontent.com/srvdigitalsystemssolutions/srvdigitalsystemssolutions/main/images/Guru-Prasad-B.jpeg" width="130" alt="Guru Prasad B"/>
 
 ### Guru Prasad B
 
-![Digital Marketing & Lead Generation](https://img.shields.io/badge/DIGITAL_MARKETING_%26_LEAD_GEN-1C1C1C?style=flat-square&labelColor=1C1C1C&color=FFE002)
+![Digital Marketing & Lead Gen](https://img.shields.io/badge/DIGITAL_MARKETING_%26_LEAD_GEN-1C1C1C?style=flat-square&labelColor=1C1C1C&color=FFE002)
 
 **B2B Marketing · Lead Generation · LinkedIn Marketing · Email Campaigns · Event Marketing**
 
@@ -137,7 +140,7 @@ Prospect research with LinkedIn Sales Navigator, Apollo and Apify.
 </tr>
 </table>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1C1C1C,50:B28228,100:1C1C1C&height=2&width=100%"/>
 
 ## Tier 3 — Technical Specialists
 
@@ -145,11 +148,11 @@ Prospect research with LinkedIn Sales Navigator, Apollo and Apify.
 <tr>
 <td align="center" width="50%" valign="top">
 
-<img src="https://raw.githubusercontent.com/srvdigitalsystemssolutions/srvdigitalsystemssolutions/main/images/Siranjeevee-R.png" width="120" alt="Siranjeevee R"/>
+<img src="https://raw.githubusercontent.com/srvdigitalsystemssolutions/srvdigitalsystemssolutions/main/images/Siranjeevee-R.png" width="130" alt="Siranjeevee R"/>
 
 ### Siranjeevee R
 
-![Embedded Systems & IoT Engineer](https://img.shields.io/badge/EMBEDDED_SYSTEMS_%26_IOT-1C1C1C?style=flat-square&labelColor=1C1C1C&color=FFE002)
+![Embedded Systems & IoT](https://img.shields.io/badge/EMBEDDED_SYSTEMS_%26_IOT-1C1C1C?style=flat-square&labelColor=1C1C1C&color=FFE002)
 
 **Embedded Systems · IoT · Mechatronics · Sensor Integration · Prototyping**
 
@@ -165,11 +168,11 @@ Automated clog-removing machine for underground drainage.
 </td>
 <td align="center" width="50%" valign="top">
 
-<img src="https://raw.githubusercontent.com/srvdigitalsystemssolutions/srvdigitalsystemssolutions/main/images/Varun-G.png" width="120" alt="Varun G"/>
+<img src="https://raw.githubusercontent.com/srvdigitalsystemssolutions/srvdigitalsystemssolutions/main/images/Varun-G.png" width="130" alt="Varun G"/>
 
 ### Varun G
 
-![Frontend & Interactive Media Developer](https://img.shields.io/badge/FRONTEND_%26_INTERACTIVE-1C1C1C?style=flat-square&labelColor=1C1C1C&color=FFE002)
+![Frontend & Interactive Media](https://img.shields.io/badge/FRONTEND_%26_INTERACTIVE-1C1C1C?style=flat-square&labelColor=1C1C1C&color=FFE002)
 
 **Frontend Development · Interactive Media · Game Development · Creative Coding**
 
@@ -184,11 +187,11 @@ Embedded and hardware prototyping in C++.
 <tr>
 <td align="center" width="50%" valign="top">
 
-<img src="https://raw.githubusercontent.com/srvdigitalsystemssolutions/srvdigitalsystemssolutions/main/images/Venkatramanujam-N-N.png" width="120" alt="Venkatramanujam N N"/>
+<img src="https://raw.githubusercontent.com/srvdigitalsystemssolutions/srvdigitalsystemssolutions/main/images/Venkatramanujam-N-N.png" width="130" alt="Venkatramanujam N N"/>
 
 ### Venkatramanujam N N
 
-![3D Printing & Manufacturing Partner](https://img.shields.io/badge/3D_PRINTING_%26_MANUFACTURING-1C1C1C?style=flat-square&labelColor=1C1C1C&color=FFE002)
+![3D Printing & Manufacturing](https://img.shields.io/badge/3D_PRINTING_%26_MANUFACTURING-1C1C1C?style=flat-square&labelColor=1C1C1C&color=FFE002)
 
 **3D Printing · Rapid Prototyping · Custom Manufacturing · Industrial Parts**
 
@@ -201,7 +204,7 @@ Functional and industrial part production.
 </td>
 <td align="center" width="50%" valign="top">
 
-<img src="https://raw.githubusercontent.com/srvdigitalsystemssolutions/srvdigitalsystemssolutions/main/images/Pallanivelraji-P.jpeg" width="120" alt="Pallanivelraji P"/>
+<img src="https://raw.githubusercontent.com/srvdigitalsystemssolutions/srvdigitalsystemssolutions/main/images/Pallanivelraji-P.jpeg" width="130" alt="Pallanivelraji P"/>
 
 ### Pallanivelraji P
 
@@ -222,12 +225,21 @@ Excellence in Engineering Award 2025 — Tamil Thai Foundation.
 </tr>
 </table>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1C1C1C,50:B28228,100:1C1C1C&height=2&width=100%"/>
 
 <div align="center">
 
 **Who does what on your project is written into every proposal.**
 
-[← Back to main README](README.md) · [Full service catalog →](SERVICES.md)
+<a href="README.md"><img src="https://img.shields.io/badge/←_Back_to_README-1C1C1C?style=for-the-badge" alt="Back"/></a>
+<a href="SERVICES.md"><img src="https://img.shields.io/badge/Full_Catalog_→-1C1C1C?style=for-the-badge" alt="Services"/></a>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1C1C1C,50:2A2A2A,100:B28228&height=100&section=footer" width="100%"/>
+
+<div align="center">
+
+<sub>© 2026 SRV Digital Systems & Solutions · Sole Proprietor · Chennai</sub>
 
 </div>
