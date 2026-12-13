@@ -1,146 +1,163 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0E0E0E,40:1C1C1C,100:B28228&height=220&section=header&text=SRV%20DIGITAL&fontSize=54&fontColor=FFE002&fontAlignY=40&desc=SYSTEMS%20%26%20SOLUTIONS&descAlignY=62&descSize=18&descColor=FFB606&animation=fadeIn&stroke=B28228&strokeWidth=2" width="100%"/>
+<img src="images/banners/banner-readme.svg" width="100%" alt="SRV Digital Systems and Solutions — corporate banner"/>
 
-<img src="https://raw.githubusercontent.com/srvdigitalsystemssolutions/srvdigitalsystemssolutions/main/images/logo.png" width="110" alt="SRV Digital Systems & Solutions"/>
+<img src="images/branding/logo.svg" width="132" alt="SRV Digital Systems &amp; Solutions logo"/>
+
+# SRV Digital Systems &amp; Solutions
 
 ### Secure Systems. Reliable Solutions. Delivered.
 
-**A Chennai-based technology consultancy. Nine specialists. One accountable lead.**
+**A Chennai-based technology &amp; engineering consultancy — nine specialists, one accountable lead.**
 
-<a href="https://srvdigitalsystemssolutions.com"><img src="https://img.shields.io/badge/🌐_srvdigitalsystemssolutions.com-1C1C1C?style=for-the-badge&logo=googlechrome&logoColor=FFE002" alt="Website"/></a>
-
-<br/>
-
-<a href="https://wa.me/918754748489"><img src="https://img.shields.io/badge/Sriram_·_Founder_·_%2B91_87547_48489-1C1C1C?style=for-the-badge&logo=whatsapp&logoColor=FFE002" alt="WhatsApp Sriram"/></a>
-<a href="https://wa.me/916379835743"><img src="https://img.shields.io/badge/Vishwa_·_CEO_·_%2B91_63798_35743-1C1C1C?style=for-the-badge&logo=whatsapp&logoColor=FFE002" alt="WhatsApp Vishwa"/></a>
+<a href="https://srvdigitalsystemssolutions.com"><img src="https://img.shields.io/badge/srvdigitalsystemssolutions.com-0B0B0B?style=for-the-badge&logo=googlechrome&logoColor=D4AF37" alt="Website"/></a>
+<a href="mailto:srvdigitalsystemssolutions@gmail.com"><img src="https://img.shields.io/badge/Email-202020?style=for-the-badge&logo=gmail&logoColor=D4AF37" alt="Email"/></a>
+<a href="https://wa.me/918754748489"><img src="https://img.shields.io/badge/WhatsApp_·_+91_87547_48489-0B0B0B?style=for-the-badge&logo=whatsapp&logoColor=D4AF37" alt="WhatsApp"/></a>
 
 <br/>
 
-<a href="mailto:srvdigitalsystemssolutions@gmail.com"><img src="https://img.shields.io/badge/Email-3B3B3B?style=for-the-badge&logo=gmail&logoColor=FFE002" alt="Email"/></a>
-<a href="https://www.instagram.com/srvdigitalsystemssolutions"><img src="https://img.shields.io/badge/Instagram-3B3B3B?style=for-the-badge&logo=instagram&logoColor=FFE002" alt="Instagram"/></a>
-<a href="https://www.facebook.com/profile.php?id=61594957097879"><img src="https://img.shields.io/badge/Facebook-3B3B3B?style=for-the-badge&logo=facebook&logoColor=FFE002" alt="Facebook"/></a>
-<a href="https://github.com/srvdigitalsystemssolutions"><img src="https://img.shields.io/badge/GitHub-3B3B3B?style=for-the-badge&logo=github&logoColor=FFE002" alt="GitHub"/></a>
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.vercel.app?font=JetBrains+Mono&weight=600&size=15&duration=3200&pause=1400&color=FFE002&center=true&vCenter=true&width=720&lines=Free+discovery.+Free+scoping.+You+pay+only+when+you+approve.;Web+%C2%B7+SaaS+%C2%B7+Security+%C2%B7+Hardware+%C2%B7+Design;Reply+within+24+hours+%E2%80%94+written+quote+within+48." alt="Typing SVG"/>
+<a href="https://github.com/srvdigitalsystemssolutions"><img src="https://img.shields.io/badge/GitHub-202020?style=flat-square&logo=github&logoColor=D4AF37" alt="GitHub"/></a>
+<a href="https://www.instagram.com/srvdigitalsystemssolutions"><img src="https://img.shields.io/badge/Instagram-202020?style=flat-square&logo=instagram&logoColor=D4AF37" alt="Instagram"/></a>
+<img src="https://img.shields.io/badge/Chennai_·_India-0B0B0B?style=flat-square" alt="Chennai, India"/>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1C1C1C,50:B28228,100:1C1C1C&height=2&width=100%"/>
+<img src="images/dividers/gold-rule.svg" width="100%" alt="divider"/>
 
-## 01 — The Promise
+## 01 · The Promise
 
-**Free discovery. Free scoping. You only pay when you approve a written quote.**
+**Free discovery. Free scoping. You pay only when you approve a written quote.**
 
-No evaluation fee. No consultation charge. No obligation. No pressure.
-
-1. **Message us.** WhatsApp, email, or a 15-minute call — whichever suits you.
+1. **Message us** — WhatsApp, email, or a 15-minute call.
 2. **We reply within 24 hours** with any clarifying questions.
 3. **You receive a written scope and fixed price within 48 hours.**
 4. **You decide.** If you say no, you owe nothing.
 
 The quote you receive is the price you pay. We don't inflate to show discounts later.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1C1C1C,50:B28228,100:1C1C1C&height=2&width=100%"/>
+<img src="images/dividers/gold-rule.svg" width="100%" alt="divider"/>
 
-## 02 — Start Here
+## 02 · Who We Are
 
-| You need… | Where to go |
-|:---|:---|
-| **A website, app, SaaS, or custom software** | [Web & Software →](SERVICES.md#01--web--software) |
-| **A security audit, hack recovery, or pen test** | [Security →](SERVICES.md#02--security) |
-| **A brand, video, CRM, or marketing programme** | [Brand & Marketing →](SERVICES.md#03--brand--marketing) |
-| **IT support, a PC build, or data recovery** | [IT & Hardware →](SERVICES.md#04--it--hardware) |
-| **Custom hardware, IoT, 3D printing, or PLC** | [Engineering →](SERVICES.md#05--engineering) |
-| **You want to know who does the work** | [Meet the team →](TEAM.md) |
-| **You're not sure what you need** | [**Message us — we'll tell you. Free.**](https://wa.me/918754748489) |
+**SRV Digital Systems &amp; Solutions** is a curator-led network of nine independent specialists in software engineering, cybersecurity, AI/ML, embedded hardware, industrial automation, marketing operations, media and manufacturing — coordinated under one brand, one written scope and one accountable lead: founder **Sriram V**.
 
-The full 65-service catalog with every starting price and typical range → **[SERVICES.md](SERVICES.md)**
+We build and secure the systems small and growing organisations run on. Where a project crosses disciplines — a website that needs a security review, a prototype that needs firmware and a 3D-printed enclosure — we deliver it end to end instead of handing you off to three vendors. [About →](ABOUT.md)
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1C1C1C,50:B28228,100:1C1C1C&height=2&width=100%"/>
+<img src="images/dividers/gold-rule.svg" width="100%" alt="divider"/>
 
-## 03 — What Things Cost
+## 03 · What We Do
 
-*Starting prices. Every project is scoped and quoted in writing.*
+| | | |
+|:---|:---|:---|
+| <img src="images/icons/div-web.svg" width="72" alt="Division 1 — Web, Apps and SaaS"/> | **Web, Apps &amp; SaaS** | Websites, e-commerce, custom applications, SaaS, institutional ERP, mobile apps, AI &amp; automation, cloud |
+| <img src="images/icons/div-security.svg" width="72" alt="Division 2 — Security"/> | **Security** | Audits, hardening, hack recovery, authorised penetration testing, DPDP compliance, cyber crime assistance |
+| <img src="images/icons/div-brand.svg" width="72" alt="Division 3 — Brand, Hardware and IT"/> | **Brand, Hardware &amp; IT** | Brand &amp; media, CRM &amp; marketing operations, IT support, PC builds, data recovery, engineering services |
 
-| Category | From |
+[SERVICES.md](SERVICES.md) · [Industries](INDUSTRIES.md) · [Industry solutions](INDUSTRY-SOLUTIONS.md)
+
+<img src="images/dividers/gold-rule.svg" width="100%" alt="divider"/>
+
+## 04 · What Things Cost
+
+*Starting prices — every project is scoped and quoted in writing.*
+
+| Category | From | | Category | From |
+|:---|:---:|:---|:---|:---:|
+| Websites &amp; landing pages | ₹8,000 | | Security audits &amp; hardening | ₹6,000 |
+| E-commerce stores | ₹28,000 | | Penetration testing | ₹35,000 |
+| Custom web apps &amp; SaaS | ₹65,000 | | Brand, logo &amp; design | ₹800 |
+| Mobile apps | ₹18,000 | | Video &amp; media | ₹500 |
+| AI &amp; business automation | ₹2,000 | | CRM &amp; marketing automation | ₹3,000 |
+| AI / ML model development | ₹25,000 | | SEO, ads &amp; social | ₹2,000 |
+| Cloud, DevOps &amp; hosting | ₹800 | | IT support &amp; PC builds | ₹600 |
+| | | | Data recovery | ₹2,000 |
+| 3D printing, CAD &amp; engineering | ₹600 | | IoT, embedded &amp; PLC | ₹8,000 |
+
+<img src="images/dividers/gold-rule.svg" width="100%" alt="divider"/>
+
+## 05 · Featured Work
+
+*Client identities kept confidential — [full portfolio →](PROJECTS.md)*
+
+| Project | Status |
 |:---|:---:|
-| Websites & landing pages | ₹8,000 |
-| E-commerce stores | ₹28,000 |
-| Custom web apps & SaaS | ₹65,000 |
-| Mobile apps | ₹18,000 |
-| AI & business automation | ₹2,000 |
-| AI / ML model development | ₹25,000 |
-| Cloud, DevOps & hosting | ₹800 |
-| Security audits & hardening | ₹6,000 |
-| Penetration testing | ₹35,000 |
-| Brand, logo & design | ₹800 |
-| Video & media | ₹500 |
-| CRM & marketing automation | ₹3,000 |
-| SEO, ads & social | ₹2,000 |
-| IT support & PC builds | ₹600 |
-| Data recovery | ₹2,000 |
-| 3D printing, CAD & engineering | ₹600 |
-| IoT, embedded & PLC | ₹8,000 |
+| 16-page industrial-automation company website with custom 13-module CMS and DPDP-compliant legal pages | Delivered |
+| 5-page custom web build for a Singapore-based client (JSON-template engine) | Delivered |
+| Custom Intel i5 desktop build + 500 GB HDD data recovery | Delivered |
+| Institutional ERP for a Chennai engineering college | In active use |
+| SaaS AI résumé analyser (Gemini API + spaCy NLP) | Built — demo on request |
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1C1C1C,50:B28228,100:1C1C1C&height=2&width=100%"/>
+## 06 · Verified Achievements
 
-## 04 — Why Clients Choose SRV
+- **IBM Z Datathon 2025 — 2nd place, national** (Team BIG IRON)
+- **2 IEEE-published research projects · 4 papers** (AI-assisted WAF; cyber security scoring system)
+- **55+ professional certifications** (founder) · **ERP in active use** at a Chennai engineering college
+- **₹13 lakh MSME Hackathon 4.0 grant** (embedded systems lead) · international delivery (Singapore, US)
 
-- **Research-backed.** Two IEEE-published research projects across four papers (WAF AI, CSSS).
-- **National recognition.** IBM Z Datathon 2025 — 2nd place, national.
-- **Deep bench.** 55+ professional certifications across the team.
-- **Full ownership.** 100% IP, source code and design files handed over. No lock-in, no hostage hosting.
-- **Institutional proof.** An ERP system in active use at a Chennai engineering college.
-- **International delivery.** Clients in Singapore and the United States.
-- **Doorstep service.** IT support, hardware, data recovery and installs within Chennai.
+[Exact titles, issuers and statuses →](ACHIEVEMENTS.md)
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1C1C1C,50:B28228,100:1C1C1C&height=2&width=100%"/>
+<img src="images/diagrams/tech-ecosystem.svg" width="100%" alt="Technology ecosystem across eight capability categories"/>
 
-## 05 — What We Don't Do
+[Full technology stack →](TECHNOLOGY-STACK.md)
 
-Knowing our limits is part of doing the work properly.
+<img src="images/dividers/gold-rule.svg" width="100%" alt="divider"/>
 
-We don't write academic or IEEE papers for others. We don't build academic projects for submission. We don't offer SOC 2 or ISO 27001 certification. We don't run red team assessments. We don't manage bug bounty programmes. We don't install solar or EV charging. We don't file patents.
+## 07 · How We Deliver
 
-**[Full list with reasons →](SERVICES.md#06--what-we-dont-do)**
+<img src="images/diagrams/delivery-workflow.svg" width="100%" alt="SRV delivery lifecycle: discovery, proposal, kickoff, build and review, delivery, support"/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1C1C1C,50:B28228,100:1C1C1C&height=2&width=100%"/>
+Written scope · milestone sign-offs · **100% source-code and IP handover** · 30-day warranty. [Full lifecycle →](PROCESS.md) · [Quality approach →](QUALITY-ASSURANCE.md)
+
+<img src="images/dividers/gold-rule.svg" width="100%" alt="divider"/>
+
+## 08 · Why SRV
+
+**One accountable lead** — a single point of contact across nine specialists · **Research-backed** — IEEE-published security research behind our WAF AI service · **Full ownership** — no lock-in, no hostage hosting · **Transparent pricing** — written fixed quotes · **Security-first** — built in from day one · **Cross-discipline** — code, hardware and security under one roof · **On the ground in Chennai** — doorstep IT support, hardware and data recovery.
+
+<img src="images/dividers/gold-rule.svg" width="100%" alt="divider"/>
+
+## 09 · Frequently Asked
+
+**Is the first consultation free?** Yes — you pay only when you approve a written quote. · **Do I own the source code?** 100% — full handover, no obligation to host with us. · **Payment terms?** &lt;₹10,000 upfront · ₹10–40K 50/50 · &gt;₹40K 30/40/30. · **Outside Chennai?** Yes — remote across India and internationally. [All FAQs →](FAQ.md)
+
+<img src="images/dividers/gold-rule.svg" width="100%" alt="divider"/>
+
+## 10 · Start a Project
 
 <div align="center">
 
-## 06 — Start a Project
-
-**Free consultation. Written quote in 48 hours. No evaluation charge.**
+**Free consultation · written quote in 48 hours · no evaluation charge**
 
 <br/>
 
-<a href="https://wa.me/918754748489"><img src="https://img.shields.io/badge/Sriram_·_Founder_·_%2B91_87547_48489-1C1C1C?style=for-the-badge&logo=whatsapp&logoColor=FFE002" alt="WhatsApp Sriram"/></a>
-<a href="https://wa.me/916379835743"><img src="https://img.shields.io/badge/Vishwa_·_CEO_·_%2B91_63798_35743-1C1C1C?style=for-the-badge&logo=whatsapp&logoColor=FFE002" alt="WhatsApp Vishwa"/></a>
+<a href="https://wa.me/918754748489"><img src="https://img.shields.io/badge/Sriram_·_Founder_·_+91_87547_48489-0B0B0B?style=for-the-badge&logo=whatsapp&logoColor=D4AF37" alt="WhatsApp Sriram"/></a>
+<a href="https://wa.me/916379835743"><img src="https://img.shields.io/badge/Vishwa_·_CEO_·_+91_63798_35743-0B0B0B?style=for-the-badge&logo=whatsapp&logoColor=D4AF37" alt="WhatsApp Vishwa"/></a>
 
 <br/>
 
-<a href="tel:+918754748489"><img src="https://img.shields.io/badge/📞_%2B91_87547_48489-3B3B3B?style=for-the-badge" alt="Phone Sriram"/></a>
-<a href="tel:+916379835743"><img src="https://img.shields.io/badge/📞_%2B91_63798_35743-3B3B3B?style=for-the-badge" alt="Phone Vishwa"/></a>
-
-<br/>
-
-<a href="mailto:srvdigitalsystemssolutions@gmail.com"><img src="https://img.shields.io/badge/✉_srvdigitalsystemssolutions@gmail.com-1C1C1C?style=for-the-badge&logo=gmail&logoColor=FFE002" alt="Email"/></a>
+<a href="mailto:srvdigitalsystemssolutions@gmail.com"><img src="https://img.shields.io/badge/srvdigitalsystemssolutions@gmail.com-202020?style=for-the-badge&logo=gmail&logoColor=D4AF37" alt="Email"/></a>
 
 <br/><br/>
 
 **Chennai, Tamil Nadu, India**
 
-[Instagram](https://www.instagram.com/srvdigitalsystemssolutions) · [Facebook](https://www.facebook.com/profile.php?id=61594957097879) · [GitHub](https://github.com/srvdigitalsystemssolutions) · [Website](https://srvdigitalsystemssolutions.com)
-
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1C1C1C,50:2A2A2A,100:B28228&height=120&section=footer&text=SRV%20DIGITAL%20SYSTEMS%20%26%20SOLUTIONS&fontSize=14&fontColor=FFE002&fontAlignY=70" width="100%"/>
+<img src="images/dividers/gold-rule.svg" width="100%" alt="divider"/>
+
+## 11 · Documentation
+
+| | | |
+|:---|:---|:---|
+| [About](ABOUT.md) · [Services](SERVICES.md) · [Industries](INDUSTRIES.md) | [Projects](PROJECTS.md) · [Team](TEAM.md) · [Achievements](ACHIEVEMENTS.md) | [Process](PROCESS.md) · [Quality](QUALITY-ASSURANCE.md) · [Stack](TECHNOLOGY-STACK.md) |
+| [Solutions](INDUSTRY-SOLUTIONS.md) · [FAQ](FAQ.md) · [Contact](CONTACT.md) | [Partnerships](PARTNERSHIPS.md) · [Support](SUPPORT.md) · [Security](SECURITY.md) | [Privacy](PRIVACY.md) · [Terms](TERMS.md) · [Brand](BRAND-GUIDELINES.md) · [Index](DOCUMENTATION.md) |
+
+<img src="images/dividers/gold-rule.svg" width="100%" alt="divider"/>
 
 <div align="center">
 
-<sub>© 2026 SRV Digital Systems & Solutions · Sole Proprietor · Chennai, India</sub>
+<sub>© 2026 SRV Digital Systems &amp; Solutions · Sole proprietorship · Chennai, Tamil Nadu, India</sub>
+
+<sub><a href="README.md">Home</a> · <a href="DOCUMENTATION.md">Index</a> · <a href="CONTACT.md">Contact</a></sub>
 
 </div>
