@@ -1,28 +1,24 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0A0A0A,50:1a1400,100:D4AF37&height=260&section=header&text=SRV%20DIGITAL%20SYSTEMS%20%26%20SOLUTIONS&fontSize=42&fontColor=D4AF37&fontAlignY=36&desc=Secure%20Systems.%20Reliable%20Solutions.%20Delivered.&descAlignY=56&descColor=F4E4A8&animation=fadeIn&stroke=D4AF37&strokeWidth=2" width="100%"/>
+<img src="images/logo.png" width="140" alt="SRV Digital Systems & Solutions logo"/>
 
-<img src="images/logo.png" width="150" alt="SRV Digital Systems & Solutions"/>
+# SRV DIGITAL SYSTEMS & SOLUTIONS
 
-<br/><br/>
+**Secure Systems. Reliable Solutions. Delivered.**
 
-<a href="https://readme-typing-svg.vercel.app">
-<img src="https://readme-typing-svg.vercel.app?font=JetBrains+Mono&weight=700&size=18&duration=3000&pause=1200&color=D4AF37&center=true&vCenter=true&width=800&lines=65%2B+Services+%E2%80%94+Tech+%C2%B7+Design+%C2%B7+Hardware+%C2%B7+Security+%C2%B7+AI;9+Specialists.+One+Team.+One+Point+of+Contact.;Chennai%2C+India+%C2%B7+Serving+Clients+Worldwide;Open+for+Business+%E2%80%94+We+Reply+Within+24+Hours" alt="Typing SVG"/>
-</a>
+Software engineering · AI and automation · Cybersecurity · Cloud · Hardware and IoT · Design
+<br/>
+Chennai, India — serving clients across India and worldwide
 
-<br/><br/>
+<br/>
 
-[![Email](https://img.shields.io/badge/Email-0A0A0A?style=for-the-badge&logo=gmail&logoColor=D4AF37)](mailto:srvdigitalsystemssolutions@gmail.com)
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-0A0A0A?style=for-the-badge&logo=whatsapp&logoColor=D4AF37)](https://wa.me/918754748489)
-[![Website](https://img.shields.io/badge/Website-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=D4AF37)](https://srvdigitalsystemssolutions.com)
-[![Instagram](https://img.shields.io/badge/Instagram-0A0A0A?style=for-the-badge&logo=instagram&logoColor=D4AF37)](https://www.instagram.com/srvdigitalsystemssolutions)
-[![Facebook](https://img.shields.io/badge/Facebook-0A0A0A?style=for-the-badge&logo=facebook&logoColor=D4AF37)](https://www.facebook.com/profile.php?id=61594957097879)
-[![GitHub](https://img.shields.io/badge/GitHub-0A0A0A?style=for-the-badge&logo=github&logoColor=D4AF37)](https://github.com/srvdigitalsystemssolutions)
-[![Location](https://img.shields.io/badge/Chennai,_India-0A0A0A?style=for-the-badge&logo=googlemaps&logoColor=D4AF37)]()
+[**WhatsApp the founder**](https://wa.me/918754748489) &nbsp;·&nbsp; [**Email**](mailto:srvdigitalsystemssolutions@gmail.com) &nbsp;·&nbsp; [**Website**](https://srvdigitalsystemssolutions.com)
+<br/>
+[Instagram](https://www.instagram.com/srvdigitalsystemssolutions) &nbsp;·&nbsp; [Facebook](https://www.facebook.com/profile.php?id=61594957097879) &nbsp;·&nbsp; [GitHub](https://github.com/srvdigitalsystemssolutions)
 
-<br/><br/>
+<br/>
 
-**[About](#-about-us)** · **[Why Us](#-why-srv)** · **[Team](#-meet-the-team)** · **[Services](#-our-services)** · **[How We Work](#-how-we-work)** · **[Pricing & Payment](#-pricing--payment)** · **[FAQ](#-faq)** · **[Contact](#-contact-us)**
+[About](#about) · [Why SRV](#why-srv) · [Capabilities](#core-capabilities) · [Services](#services-and-starting-prices) · [Technology](#technology) · [Team](#team) · [Selected Work](#selected-work) · [Process](#how-we-work) · [Pricing](#pricing-and-payment) · [Assurance](#customer-assurance) · [FAQ](#faq) · [Contact](#contact)
 
 *Last updated: December 2026*
 
@@ -30,91 +26,192 @@
 
 ---
 
-<div align="center">
+## About
 
-## 🏛️ About Us
+**SRV Digital Systems & Solutions** is a multidisciplinary technology services business based in **Chennai, Tamil Nadu**. We help businesses, startups, institutions and individuals build, secure and run the technology they depend on: software, AI systems, cloud infrastructure, hardware and IoT, and the design work that goes with them.
 
-</div>
+SRV is founder-led. **Sriram V** is the primary owner and your single point of accountability on every project. Specialist work is carried out by an independent network of nine technology and creative professionals who collaborate across disciplines, so each task goes to the person best suited to it. Your written proposal states who is doing what.
 
-**SRV Digital Systems & Solutions** is a technology company based in **Chennai, India**. We bring **software, hardware, cybersecurity, AI, and design** together under one roof — so you never have to juggle multiple vendors.
+**Who we serve:** small and medium businesses, startups, educational institutions, corporate teams and individual customers, primarily in India and also internationally.
 
-Whether you need a business website, a custom web application, a security audit, a smart-home setup, or a 3D-printed prototype — one team handles it end to end, with one person accountable to you from start to finish.
-
-**How we work:** Every project starts with a **written scope and quote**, moves through **milestone reviews**, and ends with **full documentation and 100% ownership of your source code**. Security is built in from day one — never added as an afterthought.
-
-<div align="center">
-
-![IEEE](https://img.shields.io/badge/IEEE-4_Papers_%C2%B7_2_Research_Projects-0A0A0A?style=flat-square&logo=ieee&logoColor=D4AF37)
-![Award](https://img.shields.io/badge/IBM_Z_Datathon_2025-2nd_Place_National-0A0A0A?style=flat-square&logo=ibm&logoColor=D4AF37)
-![Certs](https://img.shields.io/badge/Certifications-55%2B-0A0A0A?style=flat-square&logo=coursera&logoColor=D4AF37)
-![Ownership](https://img.shields.io/badge/Source_Code-100%25_Client_Owned-0A0A0A?style=flat-square&logo=opensourceinitiative&logoColor=D4AF37)
-
-</div>
+**Problems we solve:** getting a website, app or product built properly; automating repetitive business work; finding and fixing security weaknesses; recovering from a hacked site or lost data; setting up servers, cloud and devices; and designing the hardware, prototypes and brand material around a project.
 
 ---
 
-<div align="center">
+## Why SRV
 
-## 💎 Why SRV
-
-| What you get | What it means for you |
+| | |
 | :--- | :--- |
-| 🧩 **Everything under one roof** | Websites, apps, security, hardware, design, marketing — one team, one invoice. |
-| 📋 **Written scope before we start** | You know exactly what you'll get, when, and for how much. No surprises. |
-| 👤 **One point of contact** | The founder is personally accountable for every project. |
-| 🔓 **You own everything** | Full source code, design files, and credentials handed over. No lock-in. |
-| 🛡️ **Security-first** | Protection built into every project from day one. |
-| ✅ **Milestone reviews** | You approve each stage before we move to the next. |
-| 🛠️ **30-day warranty** | Every software deliverable is covered for 30 days after delivery. |
-| 🚪 **Doorstep service in Chennai** | On-site IT support, PC builds, automation and repairs. |
-
-</div>
+| **One coordinated team** | Software, security, hardware and design handled together, with one point of contact and one written quotation. |
+| **Written scope first** | Every project starts with a written scope, timeline and quote, so you know what you are getting and what it costs. |
+| **Milestone approvals** | You review and approve each stage before the next one begins. |
+| **Security from day one** | Protection is designed into projects from the start rather than added at the end. |
+| **Handover, not lock-in** | Custom deliverables are handed over with source code and documentation, subject to the agreed contract and third-party licences. |
+| **Honest limits** | We state clearly what we do not do (see the [FAQ](#faq)) and refer you to the right professional when a job needs one. |
+| **Doorstep service in Chennai** | On-site IT support, PC builds and hardware repair within Chennai. |
 
 ---
 
-<div align="center">
+## Core Capabilities
 
-## 🌟 Meet the Team
+SRV is organised around three primary strengths, supported by hardware and design.
 
-*9 specialists. One standard of quality.*
+**1. Software engineering and digital products**
+Websites, web applications, mobile apps, SaaS products, MVPs and e-commerce, built with documentation and full source-code handover for custom work.
 
-</div>
+**2. AI, automation and intelligent systems**
+Business process automation, custom ML models, WhatsApp and voice agents, and invoice and reminder workflows that remove manual work.
 
-**Leadership**
+**3. Cybersecurity, cloud and infrastructure**
+Authorised security assessments, penetration testing, hardening, malware recovery, compliance readiness, servers and cloud architecture.
 
-|  |  |  |
-| :---: | :---: | :---: |
-| <img src="images/Sriram-v.jpg" width="110" style="border-radius:50%"/> | <img src="images/Vishwa-Rathinam-S.png" width="110" style="border-radius:50%"/> | <img src="images/Ganesh-S.png" width="110" style="border-radius:50%"/> |
-| **Sriram V** | **Vishwa Rathinam S** | **Ganesh S** |
-| Founder | CEO — AI & Systems | Director — CRM & Marketing |
-| Cybersecurity · AI Security · Cloud · Full-Stack · Mechatronics | ML · LLM Fine-Tuning · CUDA/GPU · MLOps · Embedded | CRM · Email Marketing · Automation · Deliverability |
-| 🏆 IBM Z Datathon 2025 — 2nd Place National · 📄 4 IEEE papers · 📜 55+ certifications · IBM internship | 🎓 B.Tech AI & ML · Google Tunix Hackathon · Computer vision & RAG pipelines | 💼 7+ years experience · 98%+ delivery rate · Klaviyo Certified |
-| [LinkedIn](https://www.linkedin.com/in/sriram-v-38305a220/) · [GitHub](https://github.com/Darkwebnew) | [LinkedIn](https://www.linkedin.com/in/vishwa-rathinam-01a934282/) · [GitHub](https://github.com/VishwaRathinam14) | [LinkedIn](https://www.linkedin.com/in/ganesh-shankar-98bab5179/) |
-
-**Delivery Team**
-
-|  |  |  |
-| :---: | :---: | :---: |
-| <img src="images/Venkat-Charan-V.png" width="100" style="border-radius:50%"/> | <img src="images/Guru-Prasad-B.jpeg" width="100" style="border-radius:50%"/> | <img src="images/Siranjeevee-R.png" width="100" style="border-radius:50%"/> |
-| **Venkat Charan V** | **Guru Prasad B** | **Siranjeevee R** |
-| Developer — AI/ML & Data | Marketing & Lead Gen | Embedded Systems & IoT |
-| Python · ML · Java · JavaScript | B2B outreach · LinkedIn marketing · Events | ESP32 · Sensors · Prototyping |
-| [LinkedIn](https://www.linkedin.com/in/venkatcharanv/) · [GitHub](https://github.com/venkatcharanv) | [LinkedIn](https://www.linkedin.com/in/guru-prasad-08ab2527a/) · [GitHub](https://github.com/Gurupasad) | [LinkedIn](https://www.linkedin.com/in/siranjeevee/) · [GitHub](https://github.com/Siranjeevee23) |
-| <img src="images/Varun-G.png" width="100" style="border-radius:50%"/> | <img src="images/Venkatramanujam-N-N.png" width="100" style="border-radius:50%"/> | <img src="images/Pallanivelraji-P.jpeg" width="100" style="border-radius:50%"/> |
-| **Varun G** | **Venkatramanujam N N** | **Pallanivelraji P** |
-| Frontend & Interactive Media | 3D Printing & Manufacturing | Software Engineer — Web & Backend |
-| HTML · JavaScript · Games · Creative coding | Prototyping · Industrial parts · CAD → Print | Python · JavaScript · Java · SQL · IoT dashboards |
-| [GitHub](https://github.com/varungiri970-jpg) | [Instagram](https://www.instagram.com/nvs3d_reality) | [LinkedIn](https://www.linkedin.com/in/palanivelraj-p/) · [GitHub](https://github.com/palanivelrajp) |
+**Supporting disciplines:** hardware, IoT and embedded engineering; CAD, circuit design and 3D printing; design, media, marketing and research support.
 
 ---
 
-<div align="center">
+## Services and Starting Prices
 
-## 🧠 What We Work With
+**65 services across 6 divisions.** All prices are *starting-from* amounts in Indian rupees (₹). The exact price depends on scope and is **confirmed in writing before any work begins**.
 
-</div>
+| Mark | Meaning |
+| :---: | :--- |
+| ◆ | Doorstep service available in Chennai |
+| † | Performed only with your **written authorisation** and an agreed scope |
+| ‡ | **Advisory or assistance only.** Certification, patent filing, legal action and academic authorship remain with the relevant authority, agent or client |
+| § | **Regulated or safety-critical work.** Carried out by suitably qualified, licensed professionals where the law requires |
 
-| Area | Technologies |
+<details open>
+<summary><b>Division A: Websites, Apps and Digital Products</b> (11 services)</summary>
+
+<br/>
+
+| Service | From |
+| :--- | ---: |
+| Project & Technical Consulting | ₹1,500+ |
+| Career & Personal Branding | ₹2,000+ |
+| Web Development | ₹12,000+ |
+| Mobile App Design & Development | ₹20,000+ |
+| SaaS Product Development | ₹2,00,000+ |
+| Startup MVP Development | ₹25,000+ |
+| E-Commerce Store Setup | ₹20,000+ |
+| Domain & Hosting Setup | ₹1,000+ per year |
+| UI/UX Design & App Bug Fixing | ₹8,000+ |
+| Presentation & Pitch Decks | ₹3,000+ |
+| Digital Invitations & Event Websites | ₹1,000+ |
+
+</details>
+
+<details>
+<summary><b>Division B: AI and Automation</b> (6 services)</summary>
+
+<br/>
+
+| Service | From |
+| :--- | ---: |
+| AI & Business Automation | ₹15,000+ |
+| AI/ML Model Development | ₹25,000+ |
+| Custom AI Prompt Packs | ₹2,000+ |
+| AI Voice Agent (Tamil · Hindi · Telugu) | ₹15,000+ |
+| Invoice Automation & Payment Reminders | ₹8,000+ |
+| WhatsApp Business API (Chatbots · Broadcast) | ₹10,000+ |
+
+</details>
+
+<details>
+<summary><b>Division C: Cybersecurity and Offensive Security</b> (9 services)</summary>
+
+<br/>
+
+| Service | From |
+| :--- | ---: |
+| Ethical Hacking & Security Assessment † | ₹12,000+ |
+| Web Application Penetration Testing † | ₹25,000+ |
+| Website Hacked Recovery & Malware Removal | ₹8,000+ |
+| WordPress & CMS Security Hardening | ₹5,000+ |
+| Red Team Assessment † | ₹75,000+ |
+| Bug Bounty Program Management † | ₹15,000+ per month |
+| Cyber Crime Investigation & Support ‡ | ₹5,000+ |
+| Compliance & Security Audit (ISO · SOC 2 · GDPR · DPDP) ‡ | ₹15,000+ |
+| DPDP Compliance Audit & Setup ‡ | ₹8,000+ |
+
+All security testing is performed **only with your written authorisation** and an agreed scope. Assessment reports include CVSS-scored findings, proof-of-concept and a remediation roadmap. Cyber crime support is technical assistance for victims and does not replace a complaint to the police or cyber crime authorities.
+
+</details>
+
+<details>
+<summary><b>Division D: Cloud, Servers and Data</b> (5 services)</summary>
+
+<br/>
+
+| Service | From |
+| :--- | ---: |
+| Server Setup & Management | ₹8,000+ |
+| Cloud Architecture & DevOps | ₹15,000+ |
+| Cloud Migration & Consulting | ₹15,000+ |
+| Data Recovery (HDD · SSD · Pen drives) | ₹2,000+ |
+| Email Newsletter Setup & Management | ₹8,000+ |
+
+</details>
+
+<details>
+<summary><b>Division E: Hardware, IoT and Engineering</b> (14 services)</summary>
+
+<br/>
+
+| Service | From |
+| :--- | ---: |
+| 3D Printing & Custom Manufacturing | ₹499+ |
+| IT Support & System Services ◆ | ₹500+ |
+| PC Building & Hardware Assembly ◆ | ₹800+ |
+| Hardware Repair & Diagnostics ◆ | ₹500+ |
+| Data Backup & System Restoration | ₹2,000+ |
+| CAD Design & 3D Modeling | ₹1,000+ |
+| Circuit Design & PCB | ₹2,000+ |
+| IoT & Embedded Solutions | ₹8,000+ |
+| Embedded Firmware Development | ₹15,000+ |
+| Home Automation & Smart Home § | ₹2,500+ |
+| Electrical Works & Wiring § | ₹500+ |
+| HMI / PLC & Industrial Automation | ₹8,000+ |
+| Solar + EV Charging Setup § | ₹15,000+ |
+| Solar + EV Annual Maintenance § | ₹10,000+ per year |
+
+</details>
+
+<details>
+<summary><b>Division F: Design, Media, Marketing and Research</b> (20 services)</summary>
+
+<br/>
+
+| Service | From |
+| :--- | ---: |
+| Graphic Design & Print Services | ₹1,000+ |
+| Logo & Brand Identity | ₹3,000+ |
+| Video Editing & Content Creation | ₹1,000+ |
+| Videography & Photography | ₹500+ |
+| Motion Graphics & Animation | ₹5,000+ |
+| Podcast & Audio Production | ₹2,000+ |
+| Game Development & Interactive Apps | ₹35,000+ |
+| Content Writing & Documentation | ₹2,000+ |
+| SEO & Digital Marketing | ₹8,000+ |
+| Google Ads & Paid Advertising | ₹8,000+ |
+| Social Media Management | ₹15,000+ per month |
+| CRM & Marketing Automation | ₹12,000+ |
+| Local SEO & Google Business Profile | ₹5,000+ |
+| YouTube Thumbnails & Channel Branding | ₹500+ |
+| ERP / Accounting Software Setup (Tally · Zoho) | ₹8,000+ |
+| College & Academic Projects ‡ | ₹3,000+ |
+| IEEE Paper Publication Support ‡ | ₹5,000+ |
+| Patent Filing Support ‡ | ₹5,000+ |
+| Research & Development Consulting | ₹25,000+ |
+| Technical Training & Workshops | ₹8,000+ |
+
+</details>
+
+---
+
+## Technology
+
+| Area | Tools and technologies |
 | :--- | :--- |
 | **Web & Backend** | Python · FastAPI · Flask · Django · Node.js · Express · React · Next.js · TypeScript · Tailwind · Spring |
 | **Databases** | PostgreSQL · MySQL · MongoDB · Redis · Firebase · SQLite |
@@ -128,291 +225,266 @@ Whether you need a business website, a custom web application, a security audit,
 
 ---
 
-<div align="center">
+## Team
 
-## 💎 Our Services
+SRV works through a **specialist network of nine independent technology and creative professionals**, led and held accountable by the founder. Team members are independent collaborators, not a salaried workforce, which lets each project draw on exactly the skills it needs.
 
-### 65 services across 6 divisions
+### Founder and technical leadership
 
-*All prices are starting-from (₹). Your exact quote is always confirmed in writing before work begins.*
+<table>
+  <tr>
+    <td align="center" valign="top" width="33%">
+      <img src="images/Sriram-v.jpg" width="110" alt="Portrait of Sriram V"/><br/>
+      <b>Sriram V</b><br/>
+      Founder<br/>
+      <sub>Cybersecurity · AI Security · Cloud · Full-Stack · Mechatronics</sub><br/>
+      <sub>IBM Z Datathon 2025, 2nd place nationally · 4 IEEE papers · 55+ certifications · IBM internship</sub><br/>
+      <sub><a href="https://www.linkedin.com/in/sriram-v-38305a220/">LinkedIn</a> · <a href="https://github.com/Darkwebnew">GitHub</a></sub>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <img src="images/Vishwa-Rathinam-S.png" width="110" alt="Portrait of Vishwa Rathinam S"/><br/>
+      <b>Vishwa Rathinam S</b><br/>
+      AI &amp; Systems Specialist<br/>
+      <sub>ML · LLM Fine-Tuning · CUDA/GPU · MLOps · Embedded</sub><br/>
+      <sub>B.Tech AI &amp; ML · Google Tunix Hackathon · Computer vision and RAG pipelines</sub><br/>
+      <sub><a href="https://www.linkedin.com/in/vishwa-rathinam-01a934282/">LinkedIn</a> · <a href="https://github.com/VishwaRathinam14">GitHub</a></sub>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <img src="images/Ganesh-S.png" width="110" alt="Portrait of Ganesh S"/><br/>
+      <b>Ganesh S</b><br/>
+      CRM &amp; Marketing Specialist<br/>
+      <sub>CRM · Email Marketing · Automation · Deliverability</sub><br/>
+      <sub>7+ years experience · Klaviyo Certified</sub><br/>
+      <sub><a href="https://www.linkedin.com/in/ganesh-shankar-98bab5179/">LinkedIn</a></sub>
+    </td>
+  </tr>
+</table>
 
-</div>
+### Specialist collaborators
 
-<details open>
-<summary><b>🌐 Division A — Websites, Apps & Digital Products</b></summary>
-
-| Service | From |
-| :--- | :---: |
-| Project & Technical Consulting | ₹1,500+ |
-| Career & Personal Branding | ₹2,000+ |
-| Web Development | ₹12,000+ |
-| Mobile App Design & Development | ₹20,000+ |
-| SaaS Product Development | ₹2,00,000+ |
-| Startup MVP Development | ₹25,000+ |
-| E-Commerce Store Setup | ₹20,000+ |
-| Domain & Hosting Setup | ₹1,000+/year |
-| UI/UX Design & App Bug Fixing | ₹8,000+ |
-| Presentation & Pitch Decks | ₹3,000+ |
-| Digital Invitations & Event Websites | ₹1,000+ |
-
-</details>
-
-<details>
-<summary><b>🤖 Division B — AI & Automation</b></summary>
-
-| Service | From |
-| :--- | :---: |
-| AI & Business Automation | ₹15,000+ |
-| AI/ML Model Development | ₹25,000+ |
-| Custom AI Prompt Packs | ₹2,000+ |
-| AI Voice Agent (Tamil · Hindi · Telugu) | ₹15,000+ |
-| Invoice Automation & Payment Reminders | ₹8,000+ |
-| WhatsApp Business API (Chatbots · Broadcast) | ₹10,000+ |
-
-</details>
-
-<details>
-<summary><b>🔐 Division C — Cybersecurity & Offensive Security</b></summary>
-
-| Service | From |
-| :--- | :---: |
-| Ethical Hacking & Security Assessment | ₹12,000+ |
-| Web Application Penetration Testing | ₹25,000+ |
-| Website Hacked Recovery & Malware Removal | ₹8,000+ |
-| WordPress & CMS Security Hardening | ₹5,000+ |
-| Red Team Assessment | ₹75,000+ |
-| Bug Bounty Program Management | ₹15,000+/mo |
-| Cyber Crime Investigation & Support | ₹5,000+ |
-| Compliance & Security Audit (ISO · SOC 2 · GDPR · DPDP) | ₹15,000+ |
-| DPDP Compliance Audit & Setup | ₹8,000+ |
-
-> All security testing is performed **only with your written authorisation** and an agreed scope. Reports include CVSS-scored findings, proof-of-concept, and a remediation roadmap.
-
-</details>
-
-<details>
-<summary><b>☁️ Division D — Cloud, Servers & Data</b></summary>
-
-| Service | From |
-| :--- | :---: |
-| Server Setup & Management | ₹8,000+ |
-| Cloud Architecture & DevOps | ₹15,000+ |
-| Cloud Migration & Consulting | ₹15,000+ |
-| Data Recovery (HDD · SSD · Pen drives) | ₹2,000+ |
-| Email Newsletter Setup & Management | ₹8,000+ |
-
-</details>
-
-<details>
-<summary><b>⚙️ Division E — Hardware, IoT & Engineering</b></summary>
-
-| Service | From |
-| :--- | :---: |
-| 3D Printing & Custom Manufacturing | ₹499+ |
-| IT Support & System Services 🚪 | ₹500+ |
-| PC Building & Hardware Assembly 🚪 | ₹800+ |
-| Hardware Repair & Diagnostics 🚪 | ₹500+ |
-| Data Backup & System Restoration | ₹2,000+ |
-| CAD Design & 3D Modeling | ₹1,000+ |
-| Circuit Design & PCB | ₹2,000+ |
-| IoT & Embedded Solutions | ₹8,000+ |
-| Embedded Firmware Development | ₹15,000+ |
-| Home Automation & Smart Home | ₹2,500+ |
-| Electrical Works & Wiring | ₹500+ |
-| HMI / PLC & Industrial Automation | ₹8,000+ |
-| Solar + EV Charging Setup | ₹15,000+ |
-| Solar + EV Annual Maintenance | ₹10,000+/year |
-
-</details>
-
-<details>
-<summary><b>🎨 Division F — Design, Media & Marketing</b></summary>
-
-| Service | From |
-| :--- | :---: |
-| Graphic Design & Print Services | ₹1,000+ |
-| Logo & Brand Identity | ₹3,000+ |
-| Video Editing & Content Creation | ₹1,000+ |
-| Videography & Photography | ₹500+ |
-| Motion Graphics & Animation | ₹5,000+ |
-| Podcast & Audio Production | ₹2,000+ |
-| Game Development & Interactive Apps | ₹35,000+ |
-| Content Writing & Documentation | ₹2,000+ |
-| SEO & Digital Marketing | ₹8,000+ |
-| Google Ads & Paid Advertising | ₹8,000+ |
-| Social Media Management | ₹15,000+/mo |
-| CRM & Marketing Automation | ₹12,000+ |
-| Local SEO & Google Business Profile | ₹5,000+ |
-| YouTube Thumbnails & Channel Branding | ₹500+ |
-| ERP / Accounting Software Setup (Tally · Zoho) | ₹8,000+ |
-| College & Academic Projects | ₹3,000+ |
-| IEEE Paper Publication Support | ₹5,000+ |
-| Patent Filing Support | ₹5,000+ |
-| Research & Development Consulting | ₹25,000+ |
-| Technical Training & Workshops | ₹8,000+ |
-
-</details>
-
-<div align="center">
-
-**🚪 = Doorstep service available in Chennai**
-
-</div>
+<table>
+  <tr>
+    <td align="center" valign="top" width="33%">
+      <img src="images/Venkat-Charan-V.png" width="100" alt="Portrait of Venkat Charan V"/><br/>
+      <b>Venkat Charan V</b><br/>
+      Developer, AI/ML &amp; Data<br/>
+      <sub>Python · ML · Java · JavaScript</sub><br/>
+      <sub><a href="https://www.linkedin.com/in/venkatcharanv/">LinkedIn</a> · <a href="https://github.com/venkatcharanv">GitHub</a></sub>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <img src="images/Guru-Prasad-B.jpeg" width="100" alt="Portrait of Guru Prasad B"/><br/>
+      <b>Guru Prasad B</b><br/>
+      Marketing &amp; Lead Generation<br/>
+      <sub>B2B outreach · LinkedIn marketing · Events</sub><br/>
+      <sub><a href="https://www.linkedin.com/in/guru-prasad-08ab2527a/">LinkedIn</a> · <a href="https://github.com/Gurupasad">GitHub</a></sub>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <img src="images/Siranjeevee-R.png" width="100" alt="Portrait of Siranjeevee R"/><br/>
+      <b>Siranjeevee R</b><br/>
+      Embedded Systems &amp; IoT<br/>
+      <sub>ESP32 · Sensors · Prototyping</sub><br/>
+      <sub><a href="https://www.linkedin.com/in/siranjeevee/">LinkedIn</a> · <a href="https://github.com/Siranjeevee23">GitHub</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="top" width="33%">
+      <img src="images/Varun-G.png" width="100" alt="Portrait of Varun G"/><br/>
+      <b>Varun G</b><br/>
+      Frontend &amp; Interactive Media<br/>
+      <sub>HTML · JavaScript · Games · Creative coding</sub><br/>
+      <sub><a href="https://github.com/varungiri970-jpg">GitHub</a></sub>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <img src="images/Venkatramanujam-N-N.png" width="100" alt="Portrait of Venkatramanujam N N"/><br/>
+      <b>Venkatramanujam N N</b><br/>
+      3D Printing &amp; Manufacturing<br/>
+      <sub>Prototyping · Industrial parts · CAD to print</sub><br/>
+      <sub><a href="https://www.instagram.com/nvs3d_reality">Instagram</a></sub>
+    </td>
+    <td align="center" valign="top" width="33%">
+      <img src="images/Pallanivelraji-P.jpeg" width="100" alt="Portrait of Pallanivelraji P"/><br/>
+      <b>Pallanivelraji P</b><br/>
+      Software Engineer, Web &amp; Backend<br/>
+      <sub>Python · JavaScript · Java · SQL · IoT dashboards</sub><br/>
+      <sub><a href="https://www.linkedin.com/in/palanivelraj-p/">LinkedIn</a> · <a href="https://github.com/palanivelrajp">GitHub</a></sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
-<div align="center">
+## Selected Work
 
-## 🗂️ Recent Work
-
-*Client identities are kept confidential. Full case studies available on request.*
-
-</div>
+Client identities are kept confidential. Further detail and demonstrations are available on request.
 
 | Project | Status |
-| :--- | :---: |
-| 16-page industrial automation company website with custom 13-module CMS and DPDP-compliant legal pages | ✅ Delivered Q4 2026 |
-| 5-page custom web build for a Singapore-based client with JSON-template rendering engine | ✅ Delivered Q3 2026 |
-| Custom Intel i5 desktop build + Windows 11 Pro + Office 2021 + 500GB HDD data recovery | ✅ Delivered Q4 2026 |
-| Institutional ERP system for a Chennai engineering college | 🟢 In active use |
-| SaaS AI resume analyser (Gemini API + spaCy NLP), co-founded | ✅ Built — demo on request |
-| Multiple small-business websites for Chennai salons, law schools and retail brands | ✅ Delivered |
+| :--- | :--- |
+| 16-page industrial automation company website with a custom 13-module CMS and DPDP-aligned legal pages | Delivered Q4 2026 |
+| 5-page custom web build for a Singapore-based client, with a JSON-template rendering engine | Delivered Q3 2026 |
+| Custom Intel i5 desktop build with Windows 11 Pro, Office 2021 and 500 GB HDD data recovery | Delivered Q4 2026 |
+| Institutional ERP system for a Chennai engineering college | In active use |
+| SaaS AI resume analyser (Gemini API and spaCy NLP), co-founded | Built; demo on request |
+| Multiple small-business websites for Chennai salons, law schools and retail brands | Delivered |
 
 ---
 
-<div align="center">
-
-## 🔄 How We Work
-
-</div>
+## How We Work
 
 | Step | Stage | What happens |
 | :---: | :--- | :--- |
-| **1** | **Discovery** | Free consultation — we understand your requirement. |
-| **2** | **Proposal** | Written scope, timeline and quote within **48 hours**. |
-| **3** | **Kickoff** | Advance payment received — project starts. |
-| **4** | **Build & Review** | Regular updates. You sign off at every milestone. |
-| **5** | **Delivery** | Testing, documentation, and **full source code handover**. |
-| **6** | **Support** | 30-day warranty, plus optional maintenance retainer. |
+| 1 | **Discovery** | A free consultation to understand your requirement. |
+| 2 | **Proposal** | A written scope, timeline and quote, targeted within 48 hours of discovery. |
+| 3 | **Kickoff** | The advance payment is received and the project starts. |
+| 4 | **Build and review** | Regular updates, with your sign-off at each milestone. |
+| 5 | **Delivery** | Testing, documentation and handover of custom deliverables. |
+| 6 | **Support** | Warranty cover for the agreed scope, plus an optional maintenance retainer. |
 
 ---
 
-<div align="center">
+## Pricing and Payment
 
-## 💳 Pricing & Payment
-
-</div>
-
-**What affects your final quote**
+Listed prices are starting-from amounts. Your final quotation is issued in writing and depends on:
 
 - Scope and complexity
-- Materials / components required
-- Timeline — rush jobs add 25%
-- Revision rounds (fixed in the written scope)
-- Third-party fees (domains, hosting, licences — passed through at cost)
-- GST (see operating status below)
+- Materials and components required
+- Timeline (rush jobs add 25%)
+- Revision rounds, fixed in the written scope
+- Third-party fees such as domains, hosting and licences, passed through at cost
 
 **Payment terms**
 
 | Project value | Terms |
 | :--- | :--- |
 | Under ₹10,000 | 100% upfront |
-| ₹10,000 – ₹40,000 | 50% advance · 50% on delivery |
-| Above ₹40,000 | 30% advance · 40% at milestone · 30% on delivery |
-| 3D printing & print materials | 100% upfront |
+| ₹10,000 – ₹40,000 | 50% advance, 50% on delivery |
+| Above ₹40,000 | 30% advance, 40% at milestone, 30% on delivery |
+| 3D printing and print materials | 100% upfront |
 
-**What's NOT included (unless stated in scope)**
+**Not included unless stated in your scope:** domain and hosting fees, third-party licences and subscriptions, stock photos and premium fonts, content writing (available as an add-on), and any work added after the scope is approved.
 
-Domain & hosting fees · third-party licences · stock photos / premium fonts · content writing (available as add-on) · scope additions after approval.
-
-**Operating status**
-
-> We currently operate as a sole proprietorship registered in Chennai, Tamil Nadu. Not GST-registered as of December 2026 — GSTIN available from Q1 2027. Clients needing a GST invoice now can be billed through an invoicing intermediary at a 2% fee.
+**Tax status:** GST registration is currently not active. The business intends to initiate the registration process in January 2027. Tax-related documentation and invoicing will follow the applicable legal requirements.
 
 ---
 
-<div align="center">
+## Customer Assurance
 
-## ❓ FAQ
+- **Written scope.** Work begins only after you have approved the written scope and quote.
+- **Milestone sign-off.** Projects are delivered in stages and you approve each one.
+- **Source-code ownership.** For custom-built deliverables, source code, design files and credentials are handed over on completion, subject to the agreed contract and any third-party licences. Third-party software, themes, plugins and subscriptions remain under their own licence terms.
+- **30-day warranty.** Software deliverables are covered for 30 days after delivery against defects within the agreed scope. New features, scope additions, and failures of third-party hosting or external services are outside the warranty and are quoted or handled separately.
+- **Changes.** Every change is raised as a written change request before new work starts. Minor clarifications are absorbed at no cost; larger additions are quoted separately and begin only after your approval.
+- **Cancellation.** If you cancel mid-project, you pay for work completed to that point, together with any materials or third-party costs already purchased, as set out in your agreed terms, and you receive the deliverables completed so far.
+- **Confidentiality.** Client identities and project details are not published without permission.
 
-</div>
+---
+
+## FAQ
 
 <details>
 <summary><b>Do you work with clients outside Chennai?</b></summary>
 
-Yes — we serve clients across India and internationally via email, WhatsApp and video calls. Doorstep services are available within Chennai.
+<br/>
+
+Yes. We serve clients across India and internationally by email, WhatsApp and video call. Doorstep services are available within Chennai only.
+
 </details>
 
 <details>
 <summary><b>Do I own the source code?</b></summary>
 
-Yes, 100%. Full source code, design files, credentials and IP are handed over on completion. No vendor lock-in, no obligation to host with us.
+<br/>
+
+For custom-built work, yes. Source code, design files and credentials for your custom deliverables are handed over on completion, subject to the agreed contract and third-party licences. You are under no obligation to host with us.
+
 </details>
 
 <details>
 <summary><b>Do you offer GST invoices?</b></summary>
 
-Not yet — GST registration is in progress (expected Q1 2027). If you need a GST invoice now, we route billing through an invoicing intermediary at a 2% fee.
-</details>
+<br/>
 
-<details>
-<summary><b>How do you handle scope changes?</b></summary>
+Not at present. GST registration is currently not active, and the business intends to initiate the registration process in January 2027. Tax documentation and invoicing will follow the applicable legal requirements. If you need GST invoicing, please ask us before you commit to a project.
 
-Every change goes through a written change request before new work starts. Small clarifications are absorbed at no cost; significant additions are quoted separately and begin only after your approval.
-</details>
-
-<details>
-<summary><b>What if I cancel mid-project?</b></summary>
-
-Work is delivered in stages with your sign-off at each milestone. If you cancel, you pay only for completed work and receive everything delivered so far.
-</details>
-
-<details>
-<summary><b>Is there a warranty?</b></summary>
-
-Yes — a 30-day post-delivery warranty against defects in the agreed scope. Extended support is available through a maintenance retainer.
 </details>
 
 <details>
 <summary><b>Who actually works on my project?</b></summary>
 
-The founder is your single point of contact and accountable lead. The right specialist on the team is assigned to each task — and your written proposal states who is doing what.
+<br/>
+
+The founder is your single point of contact and accountable lead. Depending on the work, specialists from our independent network are assigned to individual tasks, and your written proposal states who is doing what.
+
+</details>
+
+<details>
+<summary><b>How do you handle scope changes?</b></summary>
+
+<br/>
+
+Through a written change request before any new work begins. You approve the cost and timeline first.
+
+</details>
+
+<details>
+<summary><b>What if I cancel mid-project?</b></summary>
+
+<br/>
+
+You pay for completed work plus materials and third-party costs already purchased, as set out in your agreed terms, and you receive what has been delivered so far.
+
+</details>
+
+<details>
+<summary><b>Is there a warranty?</b></summary>
+
+<br/>
+
+Yes. Software deliverables carry a 30-day post-delivery warranty against defects within the agreed scope. Longer support is available through a maintenance retainer.
+
+</details>
+
+<details>
+<summary><b>Is the security testing legal and safe?</b></summary>
+
+<br/>
+
+We test only systems you own or are authorised to test, and only after a written authorisation and agreed scope are in place.
+
 </details>
 
 <details>
 <summary><b>What don't you do?</b></summary>
 
-We don't issue SOC 2 or ISO 27001 certificates (readiness only — certification needs an accredited body), file patents ourselves (guidance only — filing needs a registered patent agent), or run full insurance-backed adversary simulations (we offer scoped red team assessments instead). No inflate-then-discount pricing, ever.
+<br/>
+
+We do not issue SOC 2 or ISO 27001 certificates; we offer readiness support, and certification requires an accredited body. We do not file patents ourselves; we provide guidance, and filing requires a registered patent agent. We do not run full insurance-backed adversary simulations; we offer scoped red team assessments instead. We are not a law-enforcement or legal service. Regulated electrical and solar work is carried out by suitably qualified professionals where the law requires.
+
 </details>
+
+---
+
+## Contact
+
+**Have a project in mind? Let's discuss the right technical solution.**
+
+The first consultation is free. We reply within 24 hours on business days.
+
+| Channel | Details |
+| :--- | :--- |
+| **WhatsApp (Founder, Sriram V)** | [+91 87547 48489](https://wa.me/918754748489) |
+| **Email** | [srvdigitalsystemssolutions@gmail.com](mailto:srvdigitalsystemssolutions@gmail.com) |
+| **Website** | [srvdigitalsystemssolutions.com](https://srvdigitalsystemssolutions.com) |
+| **Instagram** | [@srvdigitalsystemssolutions](https://www.instagram.com/srvdigitalsystemssolutions) |
+| **Facebook** | [SRV Digital Systems & Solutions](https://www.facebook.com/profile.php?id=61594957097879) |
+| **GitHub** | [srvdigitalsystemssolutions](https://github.com/srvdigitalsystemssolutions) |
+| **Location** | Chennai, Tamil Nadu, India |
+
+**To get a quote, send us:** what you want built or fixed, who it is for, your target timeline, and any existing materials. You will receive a written scope and quotation.
 
 ---
 
 <div align="center">
 
-## 🤝 Contact Us
-
-**Free consultation for all enquiries. We reply within 24 hours on business days.**
-
-<br/>
-
-[![WhatsApp Sriram (Founder)](https://img.shields.io/badge/WhatsApp_·_Sriram_(Founder)_·_%2B91_87547_48489-0A0A0A?style=for-the-badge&logo=whatsapp&logoColor=D4AF37)](https://wa.me/918754748489)
-[![WhatsApp Vishwa (CEO)](https://img.shields.io/badge/WhatsApp_·_Vishwa_(CEO)_·_%2B91_63798_35743-0A0A0A?style=for-the-badge&logo=whatsapp&logoColor=D4AF37)](https://wa.me/916379835743)
-[![Email](https://img.shields.io/badge/srvdigitalsystemssolutions%40gmail.com-0A0A0A?style=for-the-badge&logo=gmail&logoColor=D4AF37)](mailto:srvdigitalsystemssolutions@gmail.com)
-[![Website](https://img.shields.io/badge/srvdigitalsystemssolutions.com-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=D4AF37)](https://srvdigitalsystemssolutions.com)
-
-<br/>
-
-📍 **Chennai, Tamil Nadu, India** 🇮🇳
-
-</div>
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0A,50:1a1400,100:D4AF37&height=150&section=footer&text=SRV%20DIGITAL%20SYSTEMS%20%26%20SOLUTIONS&fontSize=20&fontColor=D4AF37&fontAlignY=65&desc=Secure%20Systems.%20Reliable%20Solutions.%20Delivered.&descAlignY=82&descColor=F4E4A8" width="100%"/>
-
-<div align="center">
-
-© 2026 **SRV Digital Systems & Solutions**. All rights reserved.
-Made with ❤️ + ☕ in Chennai 🇮🇳
+© 2026 **SRV Digital Systems & Solutions**, Chennai, India. All rights reserved.
 
 </div>
